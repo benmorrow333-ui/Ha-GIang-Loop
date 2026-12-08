@@ -1,15 +1,32 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buses &amp; Private Transport in Northern Vietnam | Sailsfly</title>
+<meta name="description" content="Book sleeper buses, limousine vans and private cars to and from Hà Giang, Hanoi, Sapa, Cao Bằng, Ninh Bình, Hạ Long Bay and more across Vietnam.">
+<link rel="canonical" href="https://sailsfly.com/transportation.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sailsfly">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Buses &amp; Private Transport in Northern Vietnam | Sailsfly">
+<meta property="og:description" content="Book sleeper buses, limousine vans and private cars to and from Hà Giang, Hanoi, Sapa, Cao Bằng, Ninh Bình, Hạ Long Bay and more across Vietnam.">
+<meta property="og:url" content="https://sailsfly.com/transportation.html">
+<meta property="og:image" content="https://sailsfly.com/limousine-bus.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Buses &amp; Private Transport in Northern Vietnam | Sailsfly">
+<meta name="twitter:description" content="Book sleeper buses, limousine vans and private cars to and from Hà Giang, Hanoi, Sapa, Cao Bằng, Ninh Bình, Hạ Long Bay and more across Vietnam.">
+<meta name="twitter:image" content="https://sailsfly.com/limousine-bus.jpg">
+<link rel="preconnect" href="https://unpkg.com" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TravelAgency","@id":"https://sailsfly.com/#organization","name":"Sailsfly","url":"https://sailsfly.com/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sailsfly.com/"},{"@type":"ListItem","position":2,"name":"Transportation","item":"https://sailsfly.com/transportation.html"}]}]}</script>
+
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <script src="./support.js"></script>
 </head>
 <body>
 <x-dc>
 <helmet>
-<title>Transportation · Hà Giang with Sailsfly</title>
 <link rel="stylesheet" href="styles.css">
 <script src="_ds_bundle.js"></script>
 <style>
@@ -83,7 +100,7 @@ a:hover { color: var(--color-accent-200); }
     <sc-for list="{{ buses }}" as="b" hint-placeholder-count="4">
       <article style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 24px clamp(24px, 5vw, 72px); align-items: center; padding: 32px 0; border-top: 1px solid var(--color-neutral-800);">
         <figure class="lighten" style="margin: 0; aspect-ratio: 3 / 2; border-radius: var(--radius-md, 8px); overflow: hidden;">
-          <img src="{{ b.img }}" alt="{{ b.alt }}" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+          <img decoding="async" src="{{ b.img }}" alt="{{ b.alt }}" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;">
         </figure>
         <div style="display: grid; gap: 12px; max-width: 520px;">
           <div style="display: flex; gap: 8px; flex-wrap: wrap;"><span class="tag tag-accent">{{ b.tag }}</span></div>
@@ -123,7 +140,7 @@ a:hover { color: var(--color-accent-200); }
       <sc-for list="{{ vehicles }}" as="v" hint-placeholder-count="5">
         <article class="card" style="display: grid; gap: 12px; align-content: start; padding: 0; overflow: hidden;">
           <figure class="lighten" style="margin: 0; aspect-ratio: 16 / 10; overflow: hidden;">
-            <img src="{{ v.img }}" alt="{{ v.alt }}" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+            <img decoding="async" src="{{ v.img }}" alt="{{ v.alt }}" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;">
           </figure>
           <div style="display: grid; gap: 10px; padding: 4px 20px 20px;">
             <div style="display: flex; gap: 8px; flex-wrap: wrap;"><span class="tag tag-accent">{{ v.seats }}</span></div>
@@ -178,17 +195,17 @@ class Component extends DCLogic {
       destinations: ['Hanoi', 'Sapa', 'Ninh Bình', 'Mù Cang Chải', 'Hoàng Su Phì', 'Hà Giang', 'Cao Bằng', 'Cát Bà', 'Hạ Long Bay', 'Đà Nẵng', 'Huế', 'Lào Cai', 'Pù Luông', 'Hội An', 'Ba Bể Lake', 'Bản Giốc'],
       busPlaces: ['Hanoi', 'Sapa', 'Ninh Bình', 'Mù Cang Chải', 'Hoàng Su Phì', 'Hà Giang', 'Cao Bằng', 'Cát Bà', 'Hạ Long Bay', 'Đà Nẵng', 'Huế', 'Lào Cai', 'Pù Luông', 'Hội An', 'Ba Bể Lake', 'Bản Giốc'],
       buses: this.withEnquire([
-        { name: 'VIP Sleeper Bus', tag: 'Most comfortable', img: 'vip-sleeper-bus.png', alt: 'Inside a VIP sleeper bus: private cabins with leather beds, blankets and starlight ceiling', copy: 'Private curtained cabins, wider beds and a blanket. The most comfortable way to travel, with departures during the day as well as overnight.' },
+        { name: 'VIP Sleeper Bus', tag: 'Most comfortable', img: 'vip-sleeper-bus.jpg', alt: 'Inside a VIP sleeper bus: private cabins with leather beds, blankets and starlight ceiling', copy: 'Private curtained cabins, wider beds and a blanket. The most comfortable way to travel, with departures during the day as well as overnight.' },
         { name: 'Regular Sleeper Bus', tag: 'Best value', img: 'regular-sleeper-bus.jpg', alt: 'Inside a regular sleeper bus: two levels of padded leather bunks with curtains', copy: 'Three rows of reclining bunks on two levels, air conditioning and a rest stop every few hours. The standard choice on most routes, running day and night.' },
         { name: 'Economy Sleeper Bus', tag: 'Lowest price', img: 'economy-sleeper-bus.jpg', alt: 'Inside an economy sleeper bus: three rows of orange leather bunks on two levels', copy: 'Good for travellers on a tight budget.' },
-        { name: 'Limousine Reclining Seat Bus', tag: 'Daytime trips', img: 'limousine-bus.png', alt: 'Inside a limousine bus: rows of quilted leather reclining seats', copy: 'Fewer passengers in wide leather recliners. Sitting upright by big windows makes it easier to enjoy the scenery.' }
+        { name: 'Limousine Reclining Seat Bus', tag: 'Daytime trips', img: 'limousine-bus.jpg', alt: 'Inside a limousine bus: rows of quilted leather reclining seats', copy: 'Fewer passengers in wide leather recliners. Sitting upright by big windows makes it easier to enjoy the scenery.' }
       ]),
       vehicles: this.withEnquire([
         { name: '5-Seater Car', seats: '5 seats', fits: '1 to 3 guests', img: F('Toyota_Vios_(XP150)_sedan_front_view.jpg'), alt: 'Toyota Vios sedan', copy: 'A comfortable sedan for solo travellers and couples, with room for two large bags.' },
         { name: '7-Seater Car', seats: '7 seats', fits: '1 to 5 guests', img: F('Toyota_Fortuner,_Vietnam_(KUN60).jpg'), alt: 'Toyota Fortuner SUV in Vietnam', copy: 'A roomy seven-seat SUV for small groups and families, built for mountain roads. Extra boot space for luggage.' },
         { name: '9-Seater Private Luxury Van', seats: '9 seats', fits: 'Up to 6 guests', img: F('Hyundai_Solati_Luxury_2.5_CRDi_Phantom_Black_(1).jpg'), alt: 'Black Hyundai Solati luxury van', copy: 'Limousine-style captain’s chairs, ambient lighting and plenty of legroom for long mountain drives.' },
         { name: '11-Seater Private Luxury Van', seats: '11 seats', fits: 'Up to 8 guests', img: F('Hyundai_Soliati_Luxury_Creamy_White_(1).jpg'), alt: 'White Hyundai Solati luxury van', copy: 'Reclining leather seats and space for a larger group’s bags. A great fit for friends travelling together.' },
-        { name: '15-Seater Private Luxury Van', seats: '15 seats', fits: 'Up to 12 guests', img: '15-seater-van.png', alt: 'Black 15-seater luxury van', copy: 'Our largest van for big groups and tours. Comfortable seats, air conditioning and a full luggage area.' }
+        { name: '15-Seater Private Luxury Van', seats: '15 seats', fits: 'Up to 12 guests', img: '15-seater-van.jpg', alt: 'Black 15-seater luxury van', copy: 'Our largest van for big groups and tours. Comfortable seats, air conditioning and a full luggage area.' }
       ], 'car')
     };
   }
